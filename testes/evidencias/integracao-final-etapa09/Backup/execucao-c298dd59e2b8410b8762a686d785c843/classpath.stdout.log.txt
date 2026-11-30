@@ -1,0 +1,9 @@
+VerificarIntegracaoBackup -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\testes-integracao-backup\classes
+br.com.estoque.Main -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.view.TelaPrincipal -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.dao.ProdutoDAO -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.model.Produto -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.database.Conexao -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.util.BackupUtils -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+org.mariadb.jdbc.Driver -> C:\Users\[perfil-local]\.m2\repository\org\mariadb\jdbc\mariadb-java-client\3.5.6\mariadb-java-client-3.5.6.jar
+Classpath confirmado. Nenhuma conexão JDBC aberta.

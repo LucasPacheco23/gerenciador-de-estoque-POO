@@ -1,0 +1,15 @@
+$ErrorActionPreference = 'Stop'
+$raiz = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../..')).Path
+$classes = Join-Path $PSScriptRoot 'classes'
+New-Item -ItemType Directory -Force -Path $classes | Out-Null
+$fontes = @(
+    (Join-Path $raiz 'src/main/java/br/com/estoque/Main.java')
+    (Join-Path $raiz 'src/main/java/br/com/estoque/model/Produto.java')
+    (Join-Path $raiz 'src/main/java/br/com/estoque/view/TelaPrincipal.java')
+    (Join-Path $PSScriptRoot 'simulado/br/com/estoque/dao/ProdutoDAO.java')
+    (Join-Path $PSScriptRoot 'VerificarSwing.java')
+)
+javac --release 21 -encoding UTF-8 -d $classes @fontes
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+java '-Dfile.encoding=UTF-8' -cp $classes VerificarSwing
+exit $LASTEXITCODE

@@ -1,0 +1,27 @@
+# Saída da compilação
+/target/
+*.class
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Configurações locais e arquivos de ambiente
+.env
+.env.*
+*.local.properties
+*.local.yml
+*.local.yaml
+credentials.properties
+secrets.properties
+
+# Configurações pessoais das IDEs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/

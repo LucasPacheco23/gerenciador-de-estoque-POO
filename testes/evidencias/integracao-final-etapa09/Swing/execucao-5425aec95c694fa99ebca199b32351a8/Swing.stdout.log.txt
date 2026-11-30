@@ -1,0 +1,36 @@
+VerificarIntegracaoSwing -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\testes-integracao-swing\classes
+br.com.estoque.Main -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\classes
+br.com.estoque.view.TelaPrincipal -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\classes
+br.com.estoque.model.Produto -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\classes
+br.com.estoque.dao.ProdutoDAO -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\classes
+br.com.estoque.database.Conexao -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Swing\execucao-5425aec95c694fa99ebca199b32351a8\target\classes
+org.mariadb.jdbc.Driver -> C:\Users\[perfil-local]\.m2\repository\org\mariadb\jdbc\mariadb-java-client\3.5.6\mariadb-java-client-3.5.6.jar
+Snapshot inicial: [Registro[codigo=1, nome=Teclado, quantidade=15], Registro[codigo=2, nome=Mouse, quantidade=20], Registro[codigo=3, nome=Monitor, quantidade=3], Registro[codigo=4, nome=Cabo HDMI, quantidade=10]]
+Nome exclusivo desta execução: TESTE_INTEGRACAO_SWING_290dc2ff-4517-4f0d-90fa-22b59e6f42fc
+A01 APROVADO
+A02 APROVADO
+A03 APROVADO
+B01 APROVADO
+B02 APROVADO
+B03 APROVADO
+Código confirmado do temporário: 8
+B04 APROVADO
+B05 APROVADO
+C01 APROVADO
+C02 APROVADO
+C03 APROVADO
+C04 APROVADO
+C05 APROVADO
+D01 APROVADO
+D02 APROVADO
+D03 APROVADO
+D04 APROVADO
+D05 APROVADO
+E01 APROVADO
+E02 APROVADO
+E03 APROVADO
+Snapshot final: [Registro[codigo=1, nome=Teclado, quantidade=15], Registro[codigo=2, nome=Mouse, quantidade=20], Registro[codigo=3, nome=Monitor, quantidade=3], Registro[codigo=4, nome=Cabo HDMI, quantidade=10]]
+E04 APROVADO
+E05 APROVADO
+E06 APROVADO
+TOTAL aprovados=24 interrompidos=0 não executados=0

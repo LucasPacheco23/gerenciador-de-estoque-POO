@@ -1,0 +1,33 @@
+VerificarIntegracaoBackup -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\testes-integracao-backup\classes
+br.com.estoque.Main -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.view.TelaPrincipal -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.dao.ProdutoDAO -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.model.Produto -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.database.Conexao -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+br.com.estoque.util.BackupUtils -> C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\classes
+org.mariadb.jdbc.Driver -> C:\Users\[perfil-local]\.m2\repository\org\mariadb\jdbc\mariadb-java-client\3.5.6\mariadb-java-client-3.5.6.jar
+A01 APROVADO
+Snapshot inicial: [Registro[codigo=1, nome=Teclado, quantidade=15], Registro[codigo=2, nome=Mouse, quantidade=20], Registro[codigo=3, nome=Monitor, quantidade=3], Registro[codigo=4, nome=Cabo HDMI, quantidade=10]]
+A02 APROVADO
+A03 APROVADO
+A04 APROVADO
+B01 APROVADO
+B02 APROVADO
+B03 APROVADO
+B04 APROVADO
+B05 APROVADO
+B06 APROVADO
+C01 APROVADO
+C02 APROVADO
+C03 APROVADO
+C04 APROVADO
+C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\testes-integracao-backup\resultados\execucao-2366076686225860783\estoque-completo.csv SHA-256 b8ad50c94eda304ee3bd4419b452cbc3924ed79be0bed2e277cb42908d97cf1c
+C:\Projeto-UniSenai_POO\gerenciador-de-estoque\target\executores\integracao\Backup\execucao-c298dd59e2b8410b8762a686d785c843\target\testes-integracao-backup\resultados\execucao-2366076686225860783\estoque-com-filtro.csv SHA-256 b8ad50c94eda304ee3bd4419b452cbc3924ed79be0bed2e277cb42908d97cf1c
+C05 APROVADO
+C06 APROVADO
+D01 APROVADO
+D02 APROVADO
+Snapshot final: [Registro[codigo=1, nome=Teclado, quantidade=15], Registro[codigo=2, nome=Mouse, quantidade=20], Registro[codigo=3, nome=Monitor, quantidade=3], Registro[codigo=4, nome=Cabo HDMI, quantidade=10]]
+D03 APROVADO
+D04 APROVADO
+TOTAL aprovados=20 interrompidos=0 não executados=0

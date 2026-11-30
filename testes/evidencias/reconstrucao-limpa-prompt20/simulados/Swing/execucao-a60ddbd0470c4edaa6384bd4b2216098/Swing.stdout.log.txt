@@ -1,0 +1,45 @@
+A01 APROVADO | Main abriu a janela com o título esperado
+A02 APROVADO | 4 linhas e códigos 1, 2, 3, 4 em ordem
+A03 APROVADO | 4 produtos, 48 unidades, 1 abaixo de 10
+A04 APROVADO | Automático, campos vazios, cadastro habilitado, alterar/excluir desabilitados e backup habilitado
+B01 APROVADO | aviso «não pode estar em branco», campos preservados e 0 escritas
+B02 APROVADO | aviso «no máximo 150», campos preservados e 0 escritas
+B03 APROVADO | aviso «Informe a quantidade em estoque», campos preservados e 0 escritas
+B04 APROVADO | aviso «não pode ser negativa», campos preservados e 0 escritas
+B05 APROVADO | aviso «quantidade inteira», campos preservados e 0 escritas
+B06 APROVADO | aviso «quantidade inteira», campos preservados e 0 escritas
+B07 APROVADO | aviso «quantidade inteira», campos preservados e 0 escritas
+B08 APROVADO | código 5, nome normalizado, quantidade 9, indicadores 5/57/2 e formulário limpo
+C01 APROVADO | seleção carregou 3/Monitor/3 e habilitou Atualizar e Excluir
+C02 APROVADO | código e nome bloqueados; quantidade editável
+C03 APROVADO | quantidade 7, indicadores [5, 55, 2], filtro mantido e seleção limpa
+C04 APROVADO | quantidade 4, indicadores [5, 52, 2], filtro mantido e seleção limpa
+C05 APROVADO | quantidade 0, indicadores [5, 48, 2], filtro mantido e seleção limpa
+C06 APROVADO | primeira linha em ordem decrescente selecionou código 4, Cabo HDMI
+D01 APROVADO | troca de Estoque baixo para Listar todos restaurou as 4 linhas
+D02 APROVADO | quantidade 0 presente no filtro, indicadores completos preservados
+D03 APROVADO | quantidade 9 presente no filtro, indicadores completos preservados
+D04 APROVADO | quantidade 10 ausente no filtro, indicadores completos preservados
+D05 APROVADO | Não encerrou o diálogo e preservou o temporário; 0 chamadas de escrita
+D06 APROVADO | Sim removeu o temporário, manteve o filtro e restaurou indicadores 4/48/1
+D07 APROVADO | seleção e campos limpos, filtro mantido, 0 escritas
+D08 APROVADO | snapshot dos quatro originais idêntico após cadastrar, atualizar e excluir apenas o temporário
+E01 APROVADO | 760 × 600, ações, campos, indicadores, status e área da tabela visíveis
+E02 APROVADO | painel limpo e escritas bloqueadas até recarregar
+E03 APROVADO | campos e ações bloqueados, clique duplicado ignorado, uma escrita concluída
+E04 APROVADO | DAO retornou false; diálogo, quantidade digitada preservada e lista corrigida após consulta
+E05 APROVADO | escrita concluída uma vez; painel limpo após falha; consulta recuperou sem repetir a escrita
+E06 APROVADO | JVM filha permaneceu aberta durante a escrita e saiu após novo pedido
+F01 APROVADO | dois pedidos mantiveram janela aberta e aviso no status, sem diálogo
+ABERTA_DURANTE_ESCRITA
+FECHADA_APOS_ESCRITA=1
+F02 APROVADO | novo pedido após uma escrita concluída fechou a janela
+F03 APROVADO | exceção antes da alteração; snapshot e campos preservados, resultado incerto
+F04 APROVADO | inserção efetuada antes da exceção; mensagem de resultado incerto
+F05 APROVADO | uma chamada de escrita e um temporário antes e depois da reconciliação
+F06 APROVADO | as três escritas bloquearam; nova falha de consulta manteve o bloqueio
+F07 APROVADO | consulta restaurou cadastro sem seleção obsoleta e orientou conferir a alteração
+F08 APROVADO | aviso no diálogo e no status, tabela vazia, indicadores indisponíveis
+F09 APROVADO | cinco carregamentos: cinco listarTodos, zero listarEstoqueBaixo
+F10 APROVADO | 0 e 9 incluídos, 10 excluído; indicadores 7/67/3
+TOTAL aprovados=42 reprovados=0 não executados=0
